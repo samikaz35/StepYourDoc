@@ -4,6 +4,7 @@
 #include <QMainWindow>
 #include <QMessageBox>
 #include <QIcon>
+#include "sydservices.h"
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -21,6 +22,7 @@ public:
 
 private:
     Ui::MainWindow *ui;
+    SYDServices* m_SYD;
 
 public slots:
 

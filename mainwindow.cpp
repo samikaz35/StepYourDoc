@@ -5,9 +5,11 @@ MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
 {
+    m_SYD = new SYDServices();
+    m_SYD->Start();
+
     ui->setupUi(this);
     ui->btnArret->setEnabled(false);
-
 
     //Connection des actions
     ui->btnArret->connect(ui->btnArret, SIGNAL(clicked(bool)),this, SLOT(btnArreteClicked()));

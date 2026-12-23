@@ -8,10 +8,12 @@ CONFIG += c++17
 
 SOURCES += \
     main.cpp \
-    mainwindow.cpp
+    mainwindow.cpp \
+    sydservices.cpp
 
 HEADERS += \
-    mainwindow.h
+    mainwindow.h \
+    sydservices.h
 
 FORMS += \
     mainwindow.ui
