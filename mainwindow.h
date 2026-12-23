@@ -2,6 +2,8 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include <QMessageBox>
+#include <QIcon>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -19,5 +21,14 @@ public:
 
 private:
     Ui::MainWindow *ui;
+
+public slots:
+
+private slots:
+    void btnArreteClicked();
+    void btnStartClicked();
+    void btnPauseClicked();
+    void btnParamClicked();
+
 };
 #endif // MAINWINDOW_H
